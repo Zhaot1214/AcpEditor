@@ -1,0 +1,1226 @@
+{
+  "positive_rule": "external_mean in [0.5,0.95), random sample without replacement",
+  "positive_sampling_seed": 42,
+  "negative_rule": "external_mean ascending then sequence ascending",
+  "random_rule": "data stage generated pool, original order, first N",
+  "models": [
+    "deepacpred",
+    "con_acp",
+    "acp_ope"
+  ],
+  "eligible_positive": 114,
+  "root_count": {
+    "positive": 100,
+    "negative": 100,
+    "random": 100
+  },
+  "roots": {
+    "positive": [
+      {
+        "root_id": "positive_0001",
+        "sequence": "PPIFTLPPYI"
+      },
+      {
+        "root_id": "positive_0002",
+        "sequence": "GFIFHIIKGLFHAGKMIHGLV"
+      },
+      {
+        "root_id": "positive_0003",
+        "sequence": "GETDPNTQLLNDLGNNMAWGAALGAPGGLGSAALGAAGGALQTVGQ"
+      },
+      {
+        "root_id": "positive_0004",
+        "sequence": "LPPDVQRV"
+      },
+      {
+        "root_id": "positive_0005",
+        "sequence": "KFAKKFAK"
+      },
+      {
+        "root_id": "positive_0006",
+        "sequence": "GLGMIAHGV"
+      },
+      {
+        "root_id": "positive_0007",
+        "sequence": "LRRMADDLN"
+      },
+      {
+        "root_id": "positive_0008",
+        "sequence": "LLDLLDL"
+      },
+      {
+        "root_id": "positive_0009",
+        "sequence": "GSRAHSSHLKSKKGQSTSRHKKWKMRRNQFWVKVQRG"
+      },
+      {
+        "root_id": "positive_0010",
+        "sequence": "KRKLYKWFAHLIKGL"
+      },
+      {
+        "root_id": "positive_0011",
+        "sequence": "RVNAAIPNIIV"
+      },
+      {
+        "root_id": "positive_0012",
+        "sequence": "EKRWRRLIFNYF"
+      },
+      {
+        "root_id": "positive_0013",
+        "sequence": "PRFWEYALRLME"
+      },
+      {
+        "root_id": "positive_0014",
+        "sequence": "YCNIHQVCHYAQRNDRSYWL"
+      },
+      {
+        "root_id": "positive_0015",
+        "sequence": "GALFLGFLGAAGSTMGAWSQPKKKRKV"
+      },
+      {
+        "root_id": "positive_0016",
+        "sequence": "AAVALLPAVLLALLAPQLGKKILAARPSKKKRHW"
+      },
+      {
+        "root_id": "positive_0017",
+        "sequence": "LTVSPWYGCGQLGKKKHRRRPSKKKRHW"
+      },
+      {
+        "root_id": "positive_0018",
+        "sequence": "AAVALLPAVLLALLAPQLGKKKHRRRPSKKKRHW"
+      },
+      {
+        "root_id": "positive_0019",
+        "sequence": "PRAWEYWLRLME"
+      },
+      {
+        "root_id": "positive_0020",
+        "sequence": "KILGVSKKIMRRISKDILTGKK"
+      },
+      {
+        "root_id": "positive_0021",
+        "sequence": "SWTWEKKLETAVNLAWTAGNSNKWTWK"
+      },
+      {
+        "root_id": "positive_0022",
+        "sequence": "RAGSPSGGPFCALARQPLTGSPPNERAFFCSSRDV"
+      },
+      {
+        "root_id": "positive_0023",
+        "sequence": "LARFVLRILKYGFK"
+      },
+      {
+        "root_id": "positive_0024",
+        "sequence": "CFQWKRAMRKVR"
+      },
+      {
+        "root_id": "positive_0025",
+        "sequence": "LLGDFKRIVQRIKDF"
+      },
+      {
+        "root_id": "positive_0026",
+        "sequence": "WYQLIRTFGNLIHQKYRKLLEAYRKLRD"
+      },
+      {
+        "root_id": "positive_0027",
+        "sequence": "VNWILGIIVV"
+      },
+      {
+        "root_id": "positive_0028",
+        "sequence": "NGVQPKYKWWKWWKKWW"
+      },
+      {
+        "root_id": "positive_0029",
+        "sequence": "GFGMLKLKKVL"
+      },
+      {
+        "root_id": "positive_0030",
+        "sequence": "VNKKLLGKLLKVVK"
+      },
+      {
+        "root_id": "positive_0031",
+        "sequence": "PIPYPIF"
+      },
+      {
+        "root_id": "positive_0032",
+        "sequence": "QLLKKVRTWYRKAWHLYGKV"
+      },
+      {
+        "root_id": "positive_0033",
+        "sequence": "CELDENNTPMC"
+      },
+      {
+        "root_id": "positive_0034",
+        "sequence": "THRPPMWSPVWP"
+      },
+      {
+        "root_id": "positive_0035",
+        "sequence": "KAQIRAMECNILGRKKRRQRRR"
+      },
+      {
+        "root_id": "positive_0036",
+        "sequence": "CWVRLGRYLLRRLKTLFT"
+      },
+      {
+        "root_id": "positive_0037",
+        "sequence": "KRFKQDGGWSHWSPWSSC"
+      },
+      {
+        "root_id": "positive_0038",
+        "sequence": "LGLPPDVQRV"
+      },
+      {
+        "root_id": "positive_0039",
+        "sequence": "AFRHSVKEELNYIRRRLERFPNRL"
+      },
+      {
+        "root_id": "positive_0040",
+        "sequence": "GFGMAKLLKVL"
+      },
+      {
+        "root_id": "positive_0041",
+        "sequence": "GFQKAKAKALACLAKALA"
+      },
+      {
+        "root_id": "positive_0042",
+        "sequence": "KISKKIMRTFLRRILTGKK"
+      },
+      {
+        "root_id": "positive_0043",
+        "sequence": "LAKKLKEYLEKLV"
+      },
+      {
+        "root_id": "positive_0044",
+        "sequence": "GEGSGA"
+      },
+      {
+        "root_id": "positive_0045",
+        "sequence": "DGRELCLDPKENWVQRVVEKFLK"
+      },
+      {
+        "root_id": "positive_0046",
+        "sequence": "RGSALTHLP"
+      },
+      {
+        "root_id": "positive_0047",
+        "sequence": "SLTQINTTLLDLEYEMKKLEEVVKKLEESYIDLKEL"
+      },
+      {
+        "root_id": "positive_0048",
+        "sequence": "DDDDKRAGSPSGGPFCALARQPLTGSPPNERAFFCSSRDV"
+      },
+      {
+        "root_id": "positive_0049",
+        "sequence": "KISKKIMRTFLRRISKDILTGKK"
+      },
+      {
+        "root_id": "positive_0050",
+        "sequence": "ILGKIVKKLVSDF"
+      },
+      {
+        "root_id": "positive_0051",
+        "sequence": "GFGMALKLKKVL"
+      },
+      {
+        "root_id": "positive_0052",
+        "sequence": "LLRHVVKILEKYL"
+      },
+      {
+        "root_id": "positive_0053",
+        "sequence": "PRFWEYWLRAME"
+      },
+      {
+        "root_id": "positive_0054",
+        "sequence": "ACHWPWCHGWHSACDLPMHPMC"
+      },
+      {
+        "root_id": "positive_0055",
+        "sequence": "GKLRLIKKLWVKKWKKKGWKA"
+      },
+      {
+        "root_id": "positive_0056",
+        "sequence": "QRSVSNAATRVCRT"
+      },
+      {
+        "root_id": "positive_0057",
+        "sequence": "RQIKIWFQNRRMKWKKKHSSGCAFL"
+      },
+      {
+        "root_id": "positive_0058",
+        "sequence": "SKVWRHWRRFWHRAHRKL"
+      },
+      {
+        "root_id": "positive_0059",
+        "sequence": "ILGKIWKGIVSDF"
+      },
+      {
+        "root_id": "positive_0060",
+        "sequence": "PRFWEYWLALME"
+      },
+      {
+        "root_id": "positive_0061",
+        "sequence": "GWRTLLKKAEVKTVGKLALKHYL"
+      },
+      {
+        "root_id": "positive_0062",
+        "sequence": "PTECQVGTTCKVES"
+      },
+      {
+        "root_id": "positive_0063",
+        "sequence": "PPIFALPPYI"
+      },
+      {
+        "root_id": "positive_0064",
+        "sequence": "RPPLVIC"
+      },
+      {
+        "root_id": "positive_0065",
+        "sequence": "FSHRGH"
+      },
+      {
+        "root_id": "positive_0066",
+        "sequence": "FLIGMTQGLICLITRKC"
+      },
+      {
+        "root_id": "positive_0067",
+        "sequence": "GALFLGWLGAAGSTMGAWSQPKKKRKV"
+      },
+      {
+        "root_id": "positive_0068",
+        "sequence": "RGDLLRHVVKILEKYL"
+      },
+      {
+        "root_id": "positive_0069",
+        "sequence": "HSDGIFTDSYSRYRKQMAVKKYLAAVLGRRYRQRFRNK"
+      },
+      {
+        "root_id": "positive_0070",
+        "sequence": "MKKLLLILFCLALALAGCKKAP"
+      },
+      {
+        "root_id": "positive_0071",
+        "sequence": "RRWQWR"
+      },
+      {
+        "root_id": "positive_0072",
+        "sequence": "QEVCMTSCDKLMKCNWMAAM"
+      },
+      {
+        "root_id": "positive_0073",
+        "sequence": "KILRGVSKKIMRRILTGKK"
+      },
+      {
+        "root_id": "positive_0074",
+        "sequence": "ILGKIWKGLVSDF"
+      },
+      {
+        "root_id": "positive_0075",
+        "sequence": "PIFPIYF"
+      },
+      {
+        "root_id": "positive_0076",
+        "sequence": "GLPPDVQRV"
+      },
+      {
+        "root_id": "positive_0077",
+        "sequence": "PIPRPIF"
+      },
+      {
+        "root_id": "positive_0078",
+        "sequence": "KPPQFTWAQWFETQHINMTSQQSTNAMQVINNYQRRSKNQNTFLL"
+      },
+      {
+        "root_id": "positive_0079",
+        "sequence": "WNWTKRF"
+      },
+      {
+        "root_id": "positive_0080",
+        "sequence": "PWRLRLRL"
+      },
+      {
+        "root_id": "positive_0081",
+        "sequence": "GFGALKLKKVL"
+      },
+      {
+        "root_id": "positive_0082",
+        "sequence": "KKIMRTFLRRISKDILTGKK"
+      },
+      {
+        "root_id": "positive_0083",
+        "sequence": "GTFAIIQ"
+      },
+      {
+        "root_id": "positive_0084",
+        "sequence": "RRRRRRRRGGMWKGFILTVVELRVPTDLTL"
+      },
+      {
+        "root_id": "positive_0085",
+        "sequence": "KITRCPMIPC"
+      },
+      {
+        "root_id": "positive_0086",
+        "sequence": "NTKNDKQM"
+      },
+      {
+        "root_id": "positive_0087",
+        "sequence": "CNEWQLKSC"
+      },
+      {
+        "root_id": "positive_0088",
+        "sequence": "VTDHPDRLWAWEKGGGVTDHPDRLWAWEK"
+      },
+      {
+        "root_id": "positive_0089",
+        "sequence": "KKIMRTFLRRISKKILTGKK"
+      },
+      {
+        "root_id": "positive_0090",
+        "sequence": "KVMRKVLGYLRNVYK"
+      },
+      {
+        "root_id": "positive_0091",
+        "sequence": "RGDLLRHVVKILSKYL"
+      },
+      {
+        "root_id": "positive_0092",
+        "sequence": "FPVPLPI"
+      },
+      {
+        "root_id": "positive_0093",
+        "sequence": "AISYGNGVYCNKEKCWVNKAENKQAITGIVIGGWASSLAGMGH"
+      },
+      {
+        "root_id": "positive_0094",
+        "sequence": "SKVWRHWRRFWHRAHRLH"
+      },
+      {
+        "root_id": "positive_0095",
+        "sequence": "AAVALLPAVLLALLAPQLGRRRHRRRPSRRRRHW"
+      },
+      {
+        "root_id": "positive_0096",
+        "sequence": "KIKKGFKKIFKRLPPIGVGVSIPLAGKR"
+      },
+      {
+        "root_id": "positive_0097",
+        "sequence": "LAIAVK"
+      },
+      {
+        "root_id": "positive_0098",
+        "sequence": "FIFHIIKGLFHAGKMI"
+      },
+      {
+        "root_id": "positive_0099",
+        "sequence": "PWIPLTPL"
+      },
+      {
+        "root_id": "positive_0100",
+        "sequence": "RWQWRMKKLG"
+      }
+    ],
+    "negative": [
+      {
+        "root_id": "negative_0001",
+        "sequence": "AVFGLGGVGLSVIMGCKAAGASRIIAVDIN"
+      },
+      {
+        "root_id": "negative_0002",
+        "sequence": "LNDGHFMPVLGFGTYAPPEVPRNRAVEV"
+      },
+      {
+        "root_id": "negative_0003",
+        "sequence": "NTNVTPHLLAGMRLIAVQQPEDPLRVL"
+      },
+      {
+        "root_id": "negative_0004",
+        "sequence": "KKVVEKNADPETTLLVYLRRKLGLCGTKLGCGEG"
+      },
+      {
+        "root_id": "negative_0005",
+        "sequence": "NWLCLSRAQQLNGDLDKARHAYQ"
+      },
+      {
+        "root_id": "negative_0006",
+        "sequence": "FYQNRAAAFEQLQKWKEVAQDCT"
+      },
+      {
+        "root_id": "negative_0007",
+        "sequence": "YAQALTDQQQFGKADEMYDKCI"
+      },
+      {
+        "root_id": "negative_0008",
+        "sequence": "PQGFDVDRDAKKLNKACKGMGTNEAAIIEILSG"
+      },
+      {
+        "root_id": "negative_0009",
+        "sequence": "VVILASLSVMFLVSLWQQKIRERLPPGPTPLPFIGNY"
+      },
+      {
+        "root_id": "negative_0010",
+        "sequence": "VAGTTAVAGQVPIMGAVKFGGDVCAAG"
+      },
+      {
+        "root_id": "negative_0011",
+        "sequence": "IFCLILWVVKAWQPRLPKGLKSPPGPWGWPLLG"
+      },
+      {
+        "root_id": "negative_0012",
+        "sequence": "AFKSMEVANFYYEADCLAAAYGGKAAPAAPPADRPGPR"
+      },
+      {
+        "root_id": "negative_0013",
+        "sequence": "VAGTESAQGPPGPAASLELWLNKATDPS"
+      },
+      {
+        "root_id": "negative_0014",
+        "sequence": "LKEERQRQKKEARIAAMASAEGQDSAEAQD"
+      },
+      {
+        "root_id": "negative_0015",
+        "sequence": "QRKKKEARAAAMAAAAAQDPADSETP"
+      },
+      {
+        "root_id": "negative_0016",
+        "sequence": "SHLELNNGTKMPTLGLGT"
+      },
+      {
+        "root_id": "negative_0017",
+        "sequence": "GNMEKAIDMFNKAINLAKSEMEMAHLYSLC"
+      },
+      {
+        "root_id": "negative_0018",
+        "sequence": "QALWLVLVLSMPPVLVAAVVGTLVSLVQ"
+      },
+      {
+        "root_id": "negative_0019",
+        "sequence": "RRLVLQARTYAQAAASPAPAAGPGQMSFTFASPTQVFF"
+      },
+      {
+        "root_id": "negative_0020",
+        "sequence": "RGGCWPRGLQQLLVPGG"
+      },
+      {
+        "root_id": "negative_0021",
+        "sequence": "RGVGGPSQQVMTPQGRGTVAAAAAAATASIAGAP"
+      },
+      {
+        "root_id": "negative_0022",
+        "sequence": "ELNPKYVKALFRRAKAHE"
+      },
+      {
+        "root_id": "negative_0023",
+        "sequence": "AAALGPGVLQATRAFHTGQPRLAPLPPLPEYGGK"
+      },
+      {
+        "root_id": "negative_0024",
+        "sequence": "GRVRSRCPGPALLLLLALAARPALAGPPAAALQ"
+      },
+      {
+        "root_id": "negative_0025",
+        "sequence": "AAAALRARILQVSSKVN"
+      },
+      {
+        "root_id": "negative_0026",
+        "sequence": "WPGILVGGARVASCRYPALGPRLA"
+      },
+      {
+        "root_id": "negative_0027",
+        "sequence": "EAAMAAAAAPGSGNGVGGGGGTAG"
+      },
+      {
+        "root_id": "negative_0028",
+        "sequence": "HLRGPADSGWMPQAAPCLSGAPQAS"
+      },
+      {
+        "root_id": "negative_0029",
+        "sequence": "APATPPRPLKRKKLQFTDVTPESSP"
+      },
+      {
+        "root_id": "negative_0030",
+        "sequence": "QGKAGEVIVTGLRTEQLSLSDAKLLLEAAMR"
+      },
+      {
+        "root_id": "negative_0031",
+        "sequence": "QTLVHNGGRLPPDLQLSAEDSSSTPS"
+      },
+      {
+        "root_id": "negative_0032",
+        "sequence": "VMGHGLCPQGARAKAAIPAALRDHEST"
+      },
+      {
+        "root_id": "negative_0033",
+        "sequence": "TGCCIAGRLANLDDQNLTVAL"
+      },
+      {
+        "root_id": "negative_0034",
+        "sequence": "GCQASLSTAQERLGHPGVPTREGVR"
+      },
+      {
+        "root_id": "negative_0035",
+        "sequence": "SRVNDQSQASRNGLKGKVLTLDTMNPCV"
+      },
+      {
+        "root_id": "negative_0036",
+        "sequence": "RHVGLLCATGPQRWRF"
+      },
+      {
+        "root_id": "negative_0037",
+        "sequence": "RKVLILTLVVAACGFVLWSSNGR"
+      },
+      {
+        "root_id": "negative_0038",
+        "sequence": "HLGRPSAPTIVAQPVSGLASPASFQPEQFQYTLDNNVLT"
+      },
+      {
+        "root_id": "negative_0039",
+        "sequence": "ISRGLLLLAALCCLAPSFL"
+      },
+      {
+        "root_id": "negative_0040",
+        "sequence": "LLALSLVLLYRYATYSHGFFKKLGIPGPKPLPLFGNVLS"
+      },
+      {
+        "root_id": "negative_0041",
+        "sequence": "VFHRVRWAPELGASLG"
+      },
+      {
+        "root_id": "negative_0042",
+        "sequence": "APARRVLQVKRVMQESSLSPAHL"
+      },
+      {
+        "root_id": "negative_0043",
+        "sequence": "EPSTGLMLVEESRWVHLGRELLPATAP"
+      },
+      {
+        "root_id": "negative_0044",
+        "sequence": "GHGRLVEIQGRLGVRIER"
+      },
+      {
+        "root_id": "negative_0045",
+        "sequence": "YAKPGAVRSPAQILQWQVLPNTVPAKS"
+      },
+      {
+        "root_id": "negative_0046",
+        "sequence": "ATRAAAARLVGTAASRTPAAARH"
+      },
+      {
+        "root_id": "negative_0047",
+        "sequence": "VRSVRAAVGGLRAISAPSAPCLPRPWGLRAG"
+      },
+      {
+        "root_id": "negative_0048",
+        "sequence": "LRVKRAMQEASFMPPLLPPAAHQRFSTVPAVP"
+      },
+      {
+        "root_id": "negative_0049",
+        "sequence": "IACLLPRVSNLELKQGKAGEVIVTGLR"
+      },
+      {
+        "root_id": "negative_0050",
+        "sequence": "YKELYYRLLTSPAADAGNTL"
+      },
+      {
+        "root_id": "negative_0051",
+        "sequence": "AASVNPLAAVELQRLSAQER"
+      },
+      {
+        "root_id": "negative_0052",
+        "sequence": "CRITKPALLVLNQETAKVVQT"
+      },
+      {
+        "root_id": "negative_0053",
+        "sequence": "LDAASPGPLALLGLLFAATLLLSALFLL"
+      },
+      {
+        "root_id": "negative_0054",
+        "sequence": "LVTPPKALLKPLSIPNQ"
+      },
+      {
+        "root_id": "negative_0055",
+        "sequence": "LTADLLGAPFFTLPKELQLALLERQTVFL"
+      },
+      {
+        "root_id": "negative_0056",
+        "sequence": "TKGNDIADLDAVAQTLKKPADDANKAVN"
+      },
+      {
+        "root_id": "negative_0057",
+        "sequence": "RKRLKEERQRQKKEARIAA"
+      },
+      {
+        "root_id": "negative_0058",
+        "sequence": "HRHQGPIFDTRPSPFNPNQPRPGPIY"
+      },
+      {
+        "root_id": "negative_0059",
+        "sequence": "MQESLRLQQQALEAR"
+      },
+      {
+        "root_id": "negative_0060",
+        "sequence": "IARLREDGIQKRVIQEGRGELPDFQDG"
+      },
+      {
+        "root_id": "negative_0061",
+        "sequence": "LRLIHFLHQTTDPYPQGPGTANQRRRR"
+      },
+      {
+        "root_id": "negative_0062",
+        "sequence": "LWARSKNDQLRISFPPGLCWG"
+      },
+      {
+        "root_id": "negative_0063",
+        "sequence": "LVRGCWTKSYPPKPCFVR"
+      },
+      {
+        "root_id": "negative_0064",
+        "sequence": "GKQYFPKVGGRLSGKAPLAAKTHRRLKP"
+      },
+      {
+        "root_id": "negative_0065",
+        "sequence": "LGSGHHDGSGDSLEMSSLDRAQ"
+      },
+      {
+        "root_id": "negative_0066",
+        "sequence": "LCTSGLWTAQASTNESSNSHRGLAPTNV"
+      },
+      {
+        "root_id": "negative_0067",
+        "sequence": "PVDTPLDLAIQQLQGLAIEELPDPPTSAPEPLNDV"
+      },
+      {
+        "root_id": "negative_0068",
+        "sequence": "LPGGLRVLVQTGH"
+      },
+      {
+        "root_id": "negative_0069",
+        "sequence": "GAAGERKLCLLSLLLIGA"
+      },
+      {
+        "root_id": "negative_0070",
+        "sequence": "RMAGPWLSLHEARLLGTRGAAAPKAV"
+      },
+      {
+        "root_id": "negative_0071",
+        "sequence": "RPKFALAQAQKCFALYRQAYTANNSSQVQAAMKGFEE"
+      },
+      {
+        "root_id": "negative_0072",
+        "sequence": "KPLGLLKPSSLMKVSGRFKAHQDA"
+      },
+      {
+        "root_id": "negative_0073",
+        "sequence": "PGRSRSAADDINPAPANM"
+      },
+      {
+        "root_id": "negative_0074",
+        "sequence": "NNQEVIDAISQAISQTPGCVL"
+      },
+      {
+        "root_id": "negative_0075",
+        "sequence": "LLAAGFCPAVLCH"
+      },
+      {
+        "root_id": "negative_0076",
+        "sequence": "GTLWALVFLGILVGMVVPSPAGTRANNTLLDSRG"
+      },
+      {
+        "root_id": "negative_0077",
+        "sequence": "TASWLGNELHSFAEMTMMKIQGIR"
+      },
+      {
+        "root_id": "negative_0078",
+        "sequence": "AAGLPGAALPLRKRPLRAPSPEPAAPRGAAGLVV"
+      },
+      {
+        "root_id": "negative_0079",
+        "sequence": "GWVTTLGPGSRGYRAPPPPRRSRE"
+      },
+      {
+        "root_id": "negative_0080",
+        "sequence": "EPQKTIWRLAIFLHLPLRLAVAKIY"
+      },
+      {
+        "root_id": "negative_0081",
+        "sequence": "HHKDSSIHHLRLSANDAEDSLRM"
+      },
+      {
+        "root_id": "negative_0082",
+        "sequence": "AALPMLWTGLVLLGLLGFPQTPAQGHDTVQPNFQQ"
+      },
+      {
+        "root_id": "negative_0083",
+        "sequence": "MFATPLRQPTNASGARPAVSMDGQETPFQYEITD"
+      },
+      {
+        "root_id": "negative_0084",
+        "sequence": "LLEFAQLHNISSRTLQRQFVAS"
+      },
+      {
+        "root_id": "negative_0085",
+        "sequence": "AKWVGDLTLCRWR"
+      },
+      {
+        "root_id": "negative_0086",
+        "sequence": "KAEVCMAVPWLSLQ"
+      },
+      {
+        "root_id": "negative_0087",
+        "sequence": "GTPGFQTPDARVISRFGFN"
+      },
+      {
+        "root_id": "negative_0088",
+        "sequence": "PNFSMETWLLLV"
+      },
+      {
+        "root_id": "negative_0089",
+        "sequence": "GSQLVYREWVGHSNVIKGPP"
+      },
+      {
+        "root_id": "negative_0090",
+        "sequence": "PRPPSKTYRGAFQN"
+      },
+      {
+        "root_id": "negative_0091",
+        "sequence": "SLINQQITQVGHGGQAGRLTETNPLTENS"
+      },
+      {
+        "root_id": "negative_0092",
+        "sequence": "GSARLTVLLRHLGCRSAGTI"
+      },
+      {
+        "root_id": "negative_0093",
+        "sequence": "LVLLTVQNSALILTLNYSRIMPGYD"
+      },
+      {
+        "root_id": "negative_0094",
+        "sequence": "VTLLFKLYCLA"
+      },
+      {
+        "root_id": "negative_0095",
+        "sequence": "WVTVRSQQRGLFPAI"
+      },
+      {
+        "root_id": "negative_0096",
+        "sequence": "RNKLDLETLTDILEHQIR"
+      },
+      {
+        "root_id": "negative_0097",
+        "sequence": "ITCQQVTSELGPCVPYLTGQGIP"
+      },
+      {
+        "root_id": "negative_0098",
+        "sequence": "TLDRDGTLVRLRFTMVALITVCCPLVAFFF"
+      },
+      {
+        "root_id": "negative_0099",
+        "sequence": "GLLLLAGLCCLVFGIMAEDAQVAQGPSQQI"
+      },
+      {
+        "root_id": "negative_0100",
+        "sequence": "LFLTGCKVDLYTGISQKEGNEMLALL"
+      }
+    ],
+    "random": [
+      {
+        "root_id": "random_0001",
+        "sequence": "NRMMSRTNMKSNSSNGKMQMPTTDRWMNYLLKTSVIPT"
+      },
+      {
+        "root_id": "random_0002",
+        "sequence": "KCGDKRKAHRT"
+      },
+      {
+        "root_id": "random_0003",
+        "sequence": "WICENDEDHSTEERGRKMVYRIE"
+      },
+      {
+        "root_id": "random_0004",
+        "sequence": "ALIFADHYWIV"
+      },
+      {
+        "root_id": "random_0005",
+        "sequence": "VFSAIYYRWRRTMHYKTISVPHGHLSVPQMS"
+      },
+      {
+        "root_id": "random_0006",
+        "sequence": "IIIVMCLTLQIDYT"
+      },
+      {
+        "root_id": "random_0007",
+        "sequence": "MDKAPHGQCRF"
+      },
+      {
+        "root_id": "random_0008",
+        "sequence": "EAKVMEFTSLIEPSQCSWEEHVTMRAMHW"
+      },
+      {
+        "root_id": "random_0009",
+        "sequence": "FDKQLIEQFLPW"
+      },
+      {
+        "root_id": "random_0010",
+        "sequence": "FIDGFSVKCW"
+      },
+      {
+        "root_id": "random_0011",
+        "sequence": "TEECWRNRDF"
+      },
+      {
+        "root_id": "random_0012",
+        "sequence": "FKELAYLEWDTQI"
+      },
+      {
+        "root_id": "random_0013",
+        "sequence": "LDSGLFGMYFHRSLWCKLVNFMRFGWK"
+      },
+      {
+        "root_id": "random_0014",
+        "sequence": "QFVKTHGSYDTTQPKT"
+      },
+      {
+        "root_id": "random_0015",
+        "sequence": "DPLLVPVEHFSLQKIIRALLHGICWAKSF"
+      },
+      {
+        "root_id": "random_0016",
+        "sequence": "PVWTPISYVLVYC"
+      },
+      {
+        "root_id": "random_0017",
+        "sequence": "PDSYPTSEQNKAWTITRYGQKE"
+      },
+      {
+        "root_id": "random_0018",
+        "sequence": "VVFFRYEDSSTKGLHPPKSYWHQCLVVHLYWVYG"
+      },
+      {
+        "root_id": "random_0019",
+        "sequence": "PLWEACNGTSCPMLMRWSYMCEAQLNLNEGSQFRS"
+      },
+      {
+        "root_id": "random_0020",
+        "sequence": "EMVRDGPDLLE"
+      },
+      {
+        "root_id": "random_0021",
+        "sequence": "FIPGPCQMSKVAYLWKWNNRKFYDFLEWPHYMQPVC"
+      },
+      {
+        "root_id": "random_0022",
+        "sequence": "LLYCNKHLMAMTDKHSHQANWGFYCDAPV"
+      },
+      {
+        "root_id": "random_0023",
+        "sequence": "SLTIPRWHQWWFSAECA"
+      },
+      {
+        "root_id": "random_0024",
+        "sequence": "IDCAYMTLSVDLQPKMFKHFAITPSNLEYDLYDT"
+      },
+      {
+        "root_id": "random_0025",
+        "sequence": "GMLRAQERDECSCTLPFKAWS"
+      },
+      {
+        "root_id": "random_0026",
+        "sequence": "LNKSIDTQEALWWLYDDTALVMYVN"
+      },
+      {
+        "root_id": "random_0027",
+        "sequence": "QVPINPTQHIYNWCETNNPDHD"
+      },
+      {
+        "root_id": "random_0028",
+        "sequence": "SMEKDSADSMIGEHHPEGPPEWLRSGFYH"
+      },
+      {
+        "root_id": "random_0029",
+        "sequence": "QQGCYLGCDSNNQDCAS"
+      },
+      {
+        "root_id": "random_0030",
+        "sequence": "SFESKHCAAMDDWLRT"
+      },
+      {
+        "root_id": "random_0031",
+        "sequence": "GSVLFPQHMALCG"
+      },
+      {
+        "root_id": "random_0032",
+        "sequence": "PHERKVMNLQAARMMDCMVHVEEGFQNEQGVGQASKPT"
+      },
+      {
+        "root_id": "random_0033",
+        "sequence": "YVMRFKSCGIADPRMCYWGGDQMCSLMCQFELQVMQLIYD"
+      },
+      {
+        "root_id": "random_0034",
+        "sequence": "YFSKRHREMYGCDGSKTKARDDWRVFLGANTVKCNC"
+      },
+      {
+        "root_id": "random_0035",
+        "sequence": "EKRVPHRQYVWWTCWCLAIAMTDQYWLVF"
+      },
+      {
+        "root_id": "random_0036",
+        "sequence": "YDWLPSEDFRGFCVIEGTSDGQLAFQD"
+      },
+      {
+        "root_id": "random_0037",
+        "sequence": "RTMRSWRFGVYNMRPKKIASWRSHTEKRFGM"
+      },
+      {
+        "root_id": "random_0038",
+        "sequence": "FWDMHHHACFNFAH"
+      },
+      {
+        "root_id": "random_0039",
+        "sequence": "TNHQMGTWQTE"
+      },
+      {
+        "root_id": "random_0040",
+        "sequence": "NCRDKAWYPLPE"
+      },
+      {
+        "root_id": "random_0041",
+        "sequence": "IRLRLKAPFPDCYKYRVRFGSRRMWTSVMLINAV"
+      },
+      {
+        "root_id": "random_0042",
+        "sequence": "PPKCSTMQSMWMRHDRQQNQYNRQRCSCTICEHAT"
+      },
+      {
+        "root_id": "random_0043",
+        "sequence": "NLMYQEIFFKMARASCAPHTRLAQWVVCVE"
+      },
+      {
+        "root_id": "random_0044",
+        "sequence": "PVAWWPSTTMQID"
+      },
+      {
+        "root_id": "random_0045",
+        "sequence": "VFTVCVHTMLNGPYHHQCEPFMQMCVYAPPG"
+      },
+      {
+        "root_id": "random_0046",
+        "sequence": "KTSKCKTCQAKSWITDKACDGLDFPWKRVAL"
+      },
+      {
+        "root_id": "random_0047",
+        "sequence": "TFYGEYGGGFLEMDCWPDVIFLEMYETAYGSV"
+      },
+      {
+        "root_id": "random_0048",
+        "sequence": "FMIQFQDIDHFL"
+      },
+      {
+        "root_id": "random_0049",
+        "sequence": "GAWCDARDFKCAKYGNRWIFHQNW"
+      },
+      {
+        "root_id": "random_0050",
+        "sequence": "SGIHTNKHSWDQQRRIS"
+      },
+      {
+        "root_id": "random_0051",
+        "sequence": "QNCDSLWHYPWNPPHSTVNARKAFTATKFGLHYI"
+      },
+      {
+        "root_id": "random_0052",
+        "sequence": "ACQAHVRYPVHWKFM"
+      },
+      {
+        "root_id": "random_0053",
+        "sequence": "FHYLYCQLWKAERAFLLDLVP"
+      },
+      {
+        "root_id": "random_0054",
+        "sequence": "AVKQFHGNRSFGMKLFAVSWITKWFHSNQR"
+      },
+      {
+        "root_id": "random_0055",
+        "sequence": "VMDRKNFMVCYVVLNSVYNCQQIYLEEKISQWQTQ"
+      },
+      {
+        "root_id": "random_0056",
+        "sequence": "GCAQKDVMCVEDEHTYMNHVEECWASYGRASLR"
+      },
+      {
+        "root_id": "random_0057",
+        "sequence": "TFNYHHHNTSMQTINRRDAVGWGNTCT"
+      },
+      {
+        "root_id": "random_0058",
+        "sequence": "RIFFPDIGKQWWIG"
+      },
+      {
+        "root_id": "random_0059",
+        "sequence": "LFDSKPVPQLAWTSVFENTFACSSYLLIGQ"
+      },
+      {
+        "root_id": "random_0060",
+        "sequence": "EDFLMLPRPNQ"
+      },
+      {
+        "root_id": "random_0061",
+        "sequence": "TCMIHPVYCCNRIMYWVT"
+      },
+      {
+        "root_id": "random_0062",
+        "sequence": "RFQYKGHNWNLETQ"
+      },
+      {
+        "root_id": "random_0063",
+        "sequence": "WYYTDDMQLVDIFL"
+      },
+      {
+        "root_id": "random_0064",
+        "sequence": "WGDVQMFWISS"
+      },
+      {
+        "root_id": "random_0065",
+        "sequence": "YCCELNQNTCICKVPMVEFMLQDQ"
+      },
+      {
+        "root_id": "random_0066",
+        "sequence": "GLAIRRIDAMKRRQMIWPFKKQLIREQSHQGVKY"
+      },
+      {
+        "root_id": "random_0067",
+        "sequence": "GPPDGPAFASDTWK"
+      },
+      {
+        "root_id": "random_0068",
+        "sequence": "DSGTCYRQTWYQEMWH"
+      },
+      {
+        "root_id": "random_0069",
+        "sequence": "VCKDVGMDTKWTA"
+      },
+      {
+        "root_id": "random_0070",
+        "sequence": "NTLWACSDKP"
+      },
+      {
+        "root_id": "random_0071",
+        "sequence": "FTLMKTDYIGLDYCIGSDEQWEDHLFRW"
+      },
+      {
+        "root_id": "random_0072",
+        "sequence": "FVNLYQREVVSYMCKIHIKHKG"
+      },
+      {
+        "root_id": "random_0073",
+        "sequence": "VKFQVYDLNQFE"
+      },
+      {
+        "root_id": "random_0074",
+        "sequence": "EYMPPMAFGCE"
+      },
+      {
+        "root_id": "random_0075",
+        "sequence": "GKVEQKFDCRSQNIWHKDYCPMGCPPWERAPWPMPCICW"
+      },
+      {
+        "root_id": "random_0076",
+        "sequence": "NGEKDPCANLTAWDHQEVTLK"
+      },
+      {
+        "root_id": "random_0077",
+        "sequence": "QMNNLMCIWRPEDGTIKTDTF"
+      },
+      {
+        "root_id": "random_0078",
+        "sequence": "QVDVLARGNWRNNEMWLWAMKIHKQDIFDWA"
+      },
+      {
+        "root_id": "random_0079",
+        "sequence": "NCEQNGHLSYFYNNFARGFYDCMKVPKKNYDKNRGGY"
+      },
+      {
+        "root_id": "random_0080",
+        "sequence": "SPDVRPAFEQDWRCTCQ"
+      },
+      {
+        "root_id": "random_0081",
+        "sequence": "HTRKYLEEIHFWKATVSGNWLNRHASEMSCQ"
+      },
+      {
+        "root_id": "random_0082",
+        "sequence": "ADCPYCEYRKQCIDHTDPHHYDGCKGQEMFGAFKTFTS"
+      },
+      {
+        "root_id": "random_0083",
+        "sequence": "TKETKTNEFFLHLKLRWWLSFCYELF"
+      },
+      {
+        "root_id": "random_0084",
+        "sequence": "NYSLKIKLATIDAKYPRDCEYNMAWIPHNNTFW"
+      },
+      {
+        "root_id": "random_0085",
+        "sequence": "KKEIMIWHWSTRFFWCDQMDNIA"
+      },
+      {
+        "root_id": "random_0086",
+        "sequence": "RFRWPNTDIKTEEPYVKWPNLSDLSHIDLMPIMC"
+      },
+      {
+        "root_id": "random_0087",
+        "sequence": "CRLGADTDECMRFY"
+      },
+      {
+        "root_id": "random_0088",
+        "sequence": "AYSECMELADYLYGCKWLRLNWGNAPALPSYDQ"
+      },
+      {
+        "root_id": "random_0089",
+        "sequence": "KKQPCTYEPRVVGTAWVPYVIPVPEIAFACDWEYCGNWM"
+      },
+      {
+        "root_id": "random_0090",
+        "sequence": "ADKCDTQMDSWKCKRSRVTARRGKNAHAQAKW"
+      },
+      {
+        "root_id": "random_0091",
+        "sequence": "SMIQCGGTVENNLNRGATICLA"
+      },
+      {
+        "root_id": "random_0092",
+        "sequence": "VISEQFYPYRNSIDRQRTIQMEHEL"
+      },
+      {
+        "root_id": "random_0093",
+        "sequence": "DDKKHHSIACMYSCQETSCACGFATIFRRS"
+      },
+      {
+        "root_id": "random_0094",
+        "sequence": "HNWEYQNQRPRDPEERHNGNLSQHSACHCKKLGPDWIAQ"
+      },
+      {
+        "root_id": "random_0095",
+        "sequence": "RKYVHKGIEDSAADSSFYNIPGDPSNDRRYMGKIITWPLE"
+      },
+      {
+        "root_id": "random_0096",
+        "sequence": "TSWKCWATIKTHCATFVFCDEACLEIVTYRRYENWVW"
+      },
+      {
+        "root_id": "random_0097",
+        "sequence": "NWLACCCADMRMLRYTPFCTSFR"
+      },
+      {
+        "root_id": "random_0098",
+        "sequence": "DPLSVAASCSHAPSLRSSDTFCLA"
+      },
+      {
+        "root_id": "random_0099",
+        "sequence": "IKETMIWRTEQIENLNG"
+      },
+      {
+        "root_id": "random_0100",
+        "sequence": "PHLWENDCPNYSWHKQSTAQWEDGNGPFALNQW"
+      }
+    ]
+  },
+  "elapsed_seconds": 29.72832348700001
+}
