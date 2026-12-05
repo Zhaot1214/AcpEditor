@@ -9,6 +9,10 @@ This framework consists of three modules:
 * a hierarchical reinforcement learning policy (`rl/`, `edit/`) that chooses an edit operation (`MUTATE`, `INSERT`, `DELETE`, or `STOP`) and target site to optimize peptide sequences
 
 
+The figure below illustrates an insertion step in AcpEditor. The policy selects the edit and its position, and the adapted ESM3 proposes the residue. The reward combines predicted anticancer activity, net charge, hydrophobicity, and predicted secondary structure to guide subsequent edits.
+
+![AcpEditor workflow showing edit selection, ESM3 residue prediction, and reward feedback](acpeditor-workflow.png)
+
 ## Requirements
 * Python >= 3.12 (tested on Linux with Python 3.12.3, PyTorch 2.8.0, CUDA 12.8)
 * Install dependencies:
